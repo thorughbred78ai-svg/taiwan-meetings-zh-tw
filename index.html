@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#202124" />
+    <meta name="description" content="非官方台灣繁體中文版視訊會議：直接在瀏覽器中進行，免下載，分享連結即可加入。" />
+    <title>Puter Meetings（非官方台灣繁體中文版）</title>
+    <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="./favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="./favicon-16.png" type="image/png" sizes="16x16" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.json" />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      (function () {
+        try {
+          var t = (localStorage.getItem('pm.theme') || '').replace(/"/g, '');
+          if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+        } catch (e) { /* private mode */ }
+      })();
+    </script>
+    <script src="https://js.puter.com/v2/"></script>
+    <script type="module" crossorigin src="./assets/index-u-j56M1K.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bcalyziq.css">
+  </head>
+  <body>
+    <div id="app" class="app"></div>
+    <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+    <footer style="position:fixed;top:0;left:50%;transform:translateX(-50%);z-index:9999;background:rgba(20,20,20,.85);color:#fff;font-size:12px;line-height:22px;padding:0 10px;border-radius:0 0 8px 8px;text-align:center;pointer-events:none;white-space:nowrap">非官方台灣繁體中文版 · MIT · 與 Puter Technologies Inc. 無隸屬</footer>
+  </body>
+</html>
