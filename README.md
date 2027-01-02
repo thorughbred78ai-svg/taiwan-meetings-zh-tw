@@ -1,6 +1,6 @@
 # Puter Meetings（非官方台灣繁體中文版）
 
-非官方台灣繁體中文版，MIT 授權，與 Puter Technologies Inc. 無隸屬、未獲背書。
+非官方台灣繁體中文版，MIT OR Apache-2.0 雙授權，與 Puter Technologies Inc. 無隸屬、未獲背書。
 介面預設繁體中文（台灣），`?lang=en` 切回英文；使用者聊天內容、參與者名稱與行事曆活動標題不翻譯。
 上游未含 Plausible 分析。授權依據見 [NOTICE.md](NOTICE.md)，上游 LICENSE 保留於 [LICENSE](LICENSE)。
 
@@ -339,3 +339,6 @@ the other.
 ## License
 
 This repository, including all its contents, sub-projects, modules, and components, is licensed under [MIT](../../LICENSE) unless explicitly stated otherwise. Third-party libraries included in this repository may be subject to their own licenses.
+
+
+Dual-licensed under MIT OR Apache-2.0; see `LICENSE` and `LICENSE-APACHE`. 本專案採 MIT OR Apache-2.0 雙授權。
